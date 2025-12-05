@@ -15,8 +15,6 @@ def home():
     return render_template("index.html")  # Render the HTML file from templates/
 
 
-
-
 @app.route("/predict", methods=["POST"])
 def predict():
     try:
